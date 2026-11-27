@@ -2913,6 +2913,10 @@ def test_centralized_updtr_multi_cup_and_fitness_only_rest_workflow(
             p.fit = fit
             p.inj = inj
             p.sus = sus
+            meta = dict(p.legacy_meta_json or {})
+            meta.pop("updtr_skip_inj_match_id", None)
+            meta.pop("updtr_skip_sus_match_id", None)
+            p.legacy_meta_json = meta
             await db.commit()
 
     async def _get_player_state(player_name: str) -> tuple[int, int, int]:

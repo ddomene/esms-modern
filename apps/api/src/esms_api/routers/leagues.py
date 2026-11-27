@@ -1447,7 +1447,12 @@ async def bootstrap_demo(
     db: AsyncSession = Depends(get_db),
 ) -> dict[str, str]:
     settings = get_settings()
-    if settings.app_env != "development" and (user is None or user.role != "ADMIN"):
+    if settings.app_env.strip().lower() not in (
+        "development",
+        "dev",
+        "test",
+        "testing",
+    ) and (user is None or user.role != "ADMIN"):
         raise HTTPException(
             status_code=403,
             detail="Solo ADMIN puede sembrar ligas demo fuera de desarrollo.",
