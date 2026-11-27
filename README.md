@@ -1,6 +1,6 @@
 # ⚽ ESMS Modern – Simulador Táctico y Portal de Competiciones de Fútbol
 
-![Version](https://img.shields.io/badge/Version-1.0.0-10b981?style=flat-square)
+[![Release](https://img.shields.io/github/v/release/ddomene/esms-modern?color=10b981&label=Release&style=flat-square)](https://github.com/ddomene/esms-modern/releases/latest)
 ![CI](https://github.com/ddomene/esms-modern/actions/workflows/ci.yml/badge.svg?branch=master)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white&style=flat-square)
