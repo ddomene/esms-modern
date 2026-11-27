@@ -1,0 +1,22 @@
+[project]
+name = "esms-worker"
+version = "0.1.0"
+description = "ARQ asynchronous match and matchday simulation worker for ESMS Modern."
+requires-python = ">=3.11"
+dependencies = [
+    "esms-engine",
+    "esms-api",
+    "arq>=0.26.1",
+    "redis>=5.2",
+]
+
+[tool.uv.sources]
+esms-engine = { workspace = true }
+esms-api = { workspace = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/esms_worker"]
